@@ -1,0 +1,29 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#233047;line-height:1.7}
+header{background:#073b2b;color:white;padding:18px 7%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{background:#d9a441;color:#073b2b;font-weight:bold;padding:12px;border-radius:50%}
+.brand h2{font-size:18px}
+.brand small{color:#f0cc77}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#f0cc77}
+.hero{min-height:480px;background:linear-gradient(90deg,rgba(3,42,30,.93),rgba(3,42,30,.55)),linear-gradient(135deg,#176047,#a0a878);display:flex;align-items:center;padding:65px 8%;color:white}
+.hero-content{max-width:700px}
+.tag,.eyebrow{color:#d39d37;font-weight:bold;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(35px,6vw,58px);line-height:1.15;margin:20px 0}
+.hero p{font-size:18px;margin-bottom:28px}
+.button{display:inline-block;background:#d9a441;color:#092f24;text-decoration:none;padding:12px 24px;border-radius:5px;font-weight:bold}
+.intro,.contact{text-align:center;padding:75px 9%;max-width:1100px;margin:auto}
+.intro h2,.admissions h2,.contact h2{font-size:32px;color:#073b2b;margin:10px 0 18px}
+.intro p{margin:12px auto;max-width:800px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:45px 8%;background:#f2f6f3}
+.feature{background:white;padding:28px;border-radius:8px;border-bottom:4px solid #d9a441}
+.feature h3{color:#07533a;margin-bottom:10px}
+.admissions{text-align:center;background:#073b2b;color:white;padding:65px 8%}
+.admissions h2{color:white}
+.admissions p{margin-bottom:22px}
+.contact p{margin:8px}
+footer{background:#05271e;color:white;text-align:center;padding:24px;font-size:13px}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center}.hero{min-height:400px;padding:45px 7%}}
