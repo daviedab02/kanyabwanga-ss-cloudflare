@@ -85,3 +85,53 @@ footer{background:var(--deep);color:white;text-align:center;padding:30px 15px;fo
   line-height: 1.7;
   color: #555;
 }
+
+/* Online Admissions Form */
+.admissions {
+  padding: 65px 8%;
+  background: #f4f8f4;
+}
+
+.application-form {
+  max-width: 650px;
+  margin: 30px auto 0;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.application-form h3 {
+  color: #176b3a;
+  margin: 22px 0 15px;
+}
+
+.application-form label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: 600;
+}
+
+.application-form input,
+.application-form select,
+.application-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font: inherit;
+}
+
+.application-form button {
+  margin-top: 22px;
+  cursor: pointer;
+}
+
+.application-form p {
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+@media(max-width:600px) {
+  .application-form { padding: 20px; }
+}
