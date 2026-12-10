@@ -1,29 +1,52 @@
+:root{--green:#073b2b;--deep:#05271e;--gold:#d9ad55;--cream:#f6f5ef;--text:#26352e}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#233047;line-height:1.7}
-header{background:#073b2b;color:white;padding:18px 7%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px}
-.brand{display:flex;align-items:center;gap:12px}
-.logo{background:#d9a441;color:#073b2b;font-weight:bold;padding:12px;border-radius:50%}
-.brand h2{font-size:18px}
-.brand small{color:#f0cc77}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:#f0cc77}
-.hero{min-height:480px;background:linear-gradient(90deg,rgba(3,42,30,.93),rgba(3,42,30,.55)),linear-gradient(135deg,#176047,#a0a878);display:flex;align-items:center;padding:65px 8%;color:white}
-.hero-content{max-width:700px}
-.tag,.eyebrow{color:#d39d37;font-weight:bold;letter-spacing:2px;font-size:12px}
-h1{font-size:clamp(35px,6vw,58px);line-height:1.15;margin:20px 0}
-.hero p{font-size:18px;margin-bottom:28px}
-.button{display:inline-block;background:#d9a441;color:#092f24;text-decoration:none;padding:12px 24px;border-radius:5px;font-weight:bold}
-.intro,.contact{text-align:center;padding:75px 9%;max-width:1100px;margin:auto}
-.intro h2,.admissions h2,.contact h2{font-size:32px;color:#073b2b;margin:10px 0 18px}
-.intro p{margin:12px auto;max-width:800px}
-.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:45px 8%;background:#f2f6f3}
-.feature{background:white;padding:28px;border-radius:8px;border-bottom:4px solid #d9a441}
-.feature h3{color:#07533a;margin-bottom:10px}
-.admissions{text-align:center;background:#073b2b;color:white;padding:65px 8%}
-.admissions h2{color:white}
-.admissions p{margin-bottom:22px}
-.contact p{margin:8px}
-footer{background:#05271e;color:white;text-align:center;padding:24px;font-size:13px}
-@media(max-width:600px){header{justify-content:center}nav{justify-content:center}.hero{min-height:400px;padding:45px 7%}}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.7}
+.header{background:var(--green);color:white;min-height:82px;padding:14px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:white;text-decoration:none}
+.logo{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-weight:900;color:var(--gold)}
+.brand strong,.brand small{display:block}
+.brand strong{font-size:17px;letter-spacing:1px}
+.brand small{font-size:10px;color:var(--gold);letter-spacing:2px}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:13px;font-weight:600}
+nav a:hover{color:var(--gold)}
+.hero{min-height:520px;background:linear-gradient(110deg,rgba(3,35,25,.97),rgba(7,59,43,.77)),linear-gradient(135deg,#235e45,#b4a16b);color:white;padding:85px 9%;display:flex;align-items:center;justify-content:space-between;gap:25px;overflow:hidden}
+.hero-content{max-width:700px;position:relative;z-index:1}
+.eyebrow{font-size:12px;letter-spacing:3px;font-weight:bold;color:#b58b39}
+.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.12;margin:20px 0}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:17px;max-width:550px;color:#e7eee9;margin-bottom:28px}
+.hero-mark{font-size:clamp(90px,18vw,190px);font-weight:900;color:rgba(255,255,255,.07);border:8px solid rgba(255,255,255,.07);border-radius:50%;width:250px;height:250px;display:grid;place-items:center;flex-shrink:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:4px;text-decoration:none;font-size:13px;font-weight:bold}
+.gold{background:var(--gold);color:var(--deep)}
+.outline{border:1px solid white;color:white}
+.motto{background:var(--gold);padding:18px;text-align:center;color:var(--deep);display:flex;justify-content:center;gap:18px;align-items:center;flex-wrap:wrap}
+.motto span{font-size:11px;letter-spacing:2px}
+.motto strong{font-size:19px;letter-spacing:2px}
+.section{padding:75px 9%}
+.section-heading{text-align:center;margin-bottom:30px}
+.section-heading h2{font-size:clamp(27px,4vw,37px);color:var(--green);line-height:1.25;margin:10px 0}
+.about>p{max-width:850px;text-align:center;margin:12px auto}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:40px}
+.stats div{background:var(--cream);padding:22px 10px;text-align:center;border-bottom:3px solid var(--gold)}
+.stats strong,.stats span{display:block}
+.stats strong{font-size:27px;color:var(--green)}
+.stats span{font-size:12px}
+.academics{background:var(--cream);padding:75px 9%}
+.academic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.academic-card{background:white;padding:28px;border-radius:5px;border-top:4px solid var(--gold)}
+.academic-card>span{font-size:30px;font-weight:bold;color:#c49b4a}
+.academic-card h3{color:var(--green);margin:8px 0}
+.academic-card p{font-size:14px}
+.admissions{background:var(--green);color:white;text-align:center;padding:70px 9%}
+.admissions h2{font-size:clamp(26px,4vw,38px);margin:12px 0}
+.admissions p{max-width:650px;margin:0 auto 25px;color:#e1e9e3}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.contact-grid>div{background:var(--cream);padding:22px;border-radius:5px}
+.contact-grid strong{color:var(--green)}
+.contact-grid a{color:var(--green)}
+footer{background:var(--deep);color:white;text-align:center;padding:30px 15px;font-size:12px}
+.footer-brand{font-weight:bold;letter-spacing:2px;color:var(--gold);font-size:17px}
+@media(max-width:700px){.header{justify-content:center;text-align:center}nav{justify-content:center;gap:13px}.hero{min-height:450px;padding:60px 7%}.hero-mark{display:none}.stats{grid-template-columns:repeat(2,1fr)}.academic-grid,.contact-grid{grid-template-columns:1fr}.section,.academics{padding:55px 7%}}
