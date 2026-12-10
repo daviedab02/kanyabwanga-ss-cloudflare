@@ -50,3 +50,38 @@ nav a:hover{color:var(--gold)}
 footer{background:var(--deep);color:white;text-align:center;padding:30px 15px;font-size:12px}
 .footer-brand{font-weight:bold;letter-spacing:2px;color:var(--gold);font-size:17px}
 @media(max-width:700px){.header{justify-content:center;text-align:center}nav{justify-content:center;gap:13px}.hero{min-height:450px;padding:60px 7%}.hero-mark{display:none}.stats{grid-template-columns:repeat(2,1fr)}.academic-grid,.contact-grid{grid-template-columns:1fr}.section,.academics{padding:55px 7%}}
+
+/* Administration and Staff */
+#administration {
+  padding: 70px 8%;
+  background: #f4f8f4;
+}
+
+#administration .section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+#administration .staff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+#administration .staff-card {
+  background: #ffffff;
+  padding: 28px 22px;
+  border-radius: 12px;
+  border-bottom: 4px solid #176b3a;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+}
+
+#administration .staff-card h3 {
+  color: #176b3a;
+  margin-bottom: 12px;
+}
+
+#administration .staff-card p {
+  line-height: 1.7;
+  color: #555;
+}
